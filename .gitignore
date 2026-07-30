@@ -1,0 +1,9 @@
+# Root ignore for when this repo is pushed to GitHub
+.env
+.env.*
+!.env.example
+node_modules/
+web/node_modules/
+web/dist/
+.DS_Store
+*.local
