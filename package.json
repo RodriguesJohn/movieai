@@ -1,0 +1,8 @@
+{
+  "name": "movieai",
+  "private": true,
+  "dependencies": {
+    "@vercel/node": "^5.3.6",
+    "openai": "^6.49.0"
+  }
+}
